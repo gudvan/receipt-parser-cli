@@ -1,0 +1,7 @@
+[project]
+name = "receipt-parser-cli"
+version = "0.1.0"
+description = "Print gas used and log counts from transaction receipt JSON"
+authors = [{ name = "Owen Ellis" }]
+requires-python = ">=3.10"
+dependencies = []
